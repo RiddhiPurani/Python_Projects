@@ -1,0 +1,2 @@
+# Python_Projects
+A collection of my practice assignments and small projects in Python.
